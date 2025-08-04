@@ -1,0 +1,40 @@
+nav a{
+    justify-content: space-around;
+    color: orange;
+    display: flex;
+    background-color: transparent;
+    font-family: serif;
+}
+nav a:hover{
+     border: white;
+    color: white;
+}
+h1{
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    color: bisque;
+}
+p{
+    justify-items: center;
+    color:orange ;
+    font-family: serif;
+    font-size: 20px;
+}
+footer{
+    justify-items: center;
+    background-color: black;
+    color: bisque;
+}
+.logo{
+    font-size: 30px;
+    font-family: sans-serif;
+    color: orange;
+}
+.logo:hover{
+    color: white;
+    border-bottom: solid white;
+}
+*{
+    background-color: black;
+}
